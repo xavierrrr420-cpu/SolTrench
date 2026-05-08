@@ -1,0 +1,19 @@
+{
+  "name": "trench-bot",
+  "version": "1.0.0",
+  "description": "Solana memecoin trenching bot with GMGN data + Jupiter swap",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dry": "DRY_RUN=true node index.js"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.95.4",
+    "@solana/spl-token": "^0.4.9",
+    "bs58": "^5.0.0",
+    "dotenv": "^16.4.5",
+    "node-fetch": "^2.7.0",
+    "node-telegram-bot-api": "^0.65.1"
+  }
+}
